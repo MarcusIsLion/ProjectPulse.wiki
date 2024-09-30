@@ -7,5 +7,13 @@ This wiki is a documentation space for the ProjectPulse project. You will find i
 ProjectPulse is a dashboard for viewing the HTDOCS folder. Filters allow you to view and files in a clearer and more precise way. In addition, it is possible to create, update or delete projects directly from the dashboard.
 
 ## Content
-   -Create a new project:<br>
-      -<a href='https://github.com/MarcusIsLion/ProjectPulse/wiki/Documentation-"type.json"'>json file ? for what ?</a>
+<ol>
+   <li>
+      <p>Create a new project:</p>
+      <ul>
+         <li>
+            <a href='https://github.com/MarcusIsLion/ProjectPulse/wiki/Documentation-"type.json"'>json file ? for what ?</a>
+         </li>
+      </ul>>
+   </li>
+</ol>
