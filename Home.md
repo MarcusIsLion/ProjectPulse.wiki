@@ -1,10 +1,9 @@
-# Bienvenue sur le wiki de ce projet
+# Welcome to the wiki of this project
 
-Ce wiki est un espace de documentation pour le projet ProjectPulse. Vous y trouverez des informations sur le projet, son fonctionnement, son organisation, etc.
+This wiki is a documentation space for the ProjectPulse project. You will find information on the project, its operation, organization, etc.
 
-## À propos du projet
+## About the project
 
-ProjectPulse est un tableau de bord pour la visualisation du dossier HTDOCS. Les filtres permettent de visualiser et dossiers de manière plus claire et plus précise. De plus, il est possible de créer, mêtre à jour, ou supprimer des projets directement depuis le tableau de bord.
+ProjectPulse is a dashboard for viewing the HTDOCS folder. Filters allow you to view and files in a clearer and more precise way. In addition, it is possible to create, update or delete projects directly from the dashboard.
 
-## Sommaire
-
+## Content
