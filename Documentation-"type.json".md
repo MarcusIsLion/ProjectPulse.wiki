@@ -1,50 +1,50 @@
-# Documentation du fichier `type.json`
+# Documentation of `type.json`
 
-Le fichier `type.json` contient des informations relatives à un projet. Ce fichier peut être modifié manuellement pour ajuster les paramètres du projet, tels que le type de site, l'état actuel, la visibilité et les langages de programmation utilisés.
+The file `type.json` contains information about a project. This file can be edited manually to adjust project parameters, such as site type, current state, visibility and programming languages used.
 
-## Structure du fichier
+## File structure
 
-Le fichier est structuré au format JSON et contient les clés suivantes :
+The file is structured in JSON format and contains the following keys:
 
-### Clé: type<br />
+### Key: type<br />
 - **Description**: <br />
-     Définit le type de projet.<br />
-- **Exemple**:<br />
+     Defines the type of project. <br />
+- **Example**:<br />
      "type": "Game website"<br />
 
-### Clé: state<br />
+### Key: state<br />
 - **Description**: <br />
-     Représente l'état actuel du projet.<br />
-- **Valeurs possibles**:<br />
-     1. "Stoped" : Le projet est abandonné.<br />
-     2. "Standby" : Le projet est en pause.<br />
-     3. "Development" : Le projet est en cours de développement.<br />
-     4. "Finished" : Le projet est terminé.<br />
-- **Exemple**:<br />
-    "state": "StandBy"<br />
+     Represents the current status of the project. <br />
+- **Possible values**:<br />
+     1. "Stoped": The project is abandoned.<br />
+     2. "Standby": The project is paused. <br />
+     3. "Development": The project is in development. <br />
+     4. "Finished": The project is complete. <br />
+- **Example**:<br />
+    "state": "StandBy"<br/>
 
-### Clé: visual<br />
+### Key: visual<br />
 - **Description**: <br />
-     Détermine la visibilité du projet.<br />
-- **Valeurs possibles**:<br />
-     1. "hidden" : Le projet est masqué.<br />
-     2. "visible" : Le projet est visible.<br />
-- **Exemple**:<br />
-     "visual": "hidden"<br />
+     Determines project visibility. <br />
+- **Possible values**:<br />
+     1. "hidden": The project is hidden. <br />
+     2. "visible": The project is visible. <br />
+- **Example**:<br />
+     "visual": "hidden"<br/>
 
-### Clé: language<br />
+### Key: language<br />
 - **Description**: <br />
-    Liste les langages de programmation utilisés dans le projet.<br />
-- **Valeurs possibles**:<br />
-    - Chaîne de caractères listant un ou plusieurs langages de programmation, séparés par des barres obliques (/).<br />
-- **Exemple**:<br />
+    Lists the programming languages used in the project. <br />
+- **Possible values**:<br />
+    - String listing one or more programming languages, separated by slashes (/). <br />
+- **Example**:<br />
     "language": "PHP/HTML/CSS/JS/SQL"<br /><br />
 
 
-### So this is en complete exemple for the file "type.json":<br />
+### So this is in complete example for the file "type.json":<br />
 {<br />
-    "type": "Game website",<br />
-    "state": "Standby",<br />
-    "visual": "hidden",<br />
+    "type": "Game website",<br/>
+    "state": "Standby",<br/>
+    "visual": "hidden",<br/>
     "language": "PHP/HTML/CSS/JS/SQL"<br />
 }
